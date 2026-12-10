@@ -1,1 +1,29 @@
-hello worldgu sunless
+/*git add.
+git commit -m "message"
+git remote add origin <origin-url>
+git push origin <branch-name>
+
+*commands you use only once:
+git config --global user.name "sunil"
+git config --global user.email "sunil@gmail.com"
+git init -> per project 
+git remote add origin<url> -> per project
+
+git init
+
+.git -> changes -> hidden folder 
+
+ls-la
+
+git is a version management tool code ko lagi
+
+-git branch #lists all the current branch in git repository 
+-git checkout -b <branch-name> feat, fix, chore, docs refactor->
+feat/about-me-page, fix/about-me-name-because-i-made-a (x) 
+-git branch-> master 
+feat/about-me-page*/
+
+Sunless is the main protagonist of a web novel named shadow slave. 
+However the name of the novel should be: born as a slave but the 
+shadow system helps me crack a white baddie while being the most
+honest man in two worlds.
