@@ -21,7 +21,8 @@ git is a version management tool code ko lagi
 -git checkout -b <branch-name> feat, fix, chore, docs refactor->
 feat/about-me-page, fix/about-me-name-because-i-made-a (x) 
 -git branch-> master 
-feat/about-me-page*/
+feat/about-me-page
+*/
 
 Sunless is the main protagonist of a web novel named shadow slave. 
 However the name of the novel should be: born as a slave but the 
